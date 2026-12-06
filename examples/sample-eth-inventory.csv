@@ -1,0 +1,11 @@
+address,code_hex,nonce,balance_eth
+# Spent EOA: secp256k1 pubkey permanently exposed on-chain
+0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045,0x,42,120.5
+# EIP-7702 Delegated EOA: 23-byte 0xef0100<delegate> code; EOA key is exposed
+0x1111111111111111111111111111111111111111,0xef01002222222222222222222222222222222222222222,1,15.0
+# Fresh never-spent EOA: pubkey hidden behind Keccak-256 hash until first spend
+0x3333333333333333333333333333333333333333,0x,0,0.5
+# Smart contract account
+0x4444444444444444444444444444444444444444,0x6080604052,1,250.0
+# Format-only offline row (missing code & nonce) -> fail-closed UNDETERMINED / Unknown
+0x5555555555555555555555555555555555555555,,,

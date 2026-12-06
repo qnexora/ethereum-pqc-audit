@@ -1,0 +1,14 @@
+[package]
+name = "eth-pqc-cli"
+description = "Offline CLI for Ethereum EIP-7702 quantum-exposure auditing and keccak256 WOTS+ EVM gas benchmarking"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[dependencies]
+eth-pqc-core = { workspace = true }
+serde_json = { workspace = true }
+
+[lints]
+workspace = true
