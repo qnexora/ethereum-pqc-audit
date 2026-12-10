@@ -1,5 +1,9 @@
 # QNexora Ethereum Post-Quantum Audit & Verifier Benchmark (`ethereum-pqc-audit`)
 
+[![CI](https://github.com/qnexora/ethereum-pqc-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/qnexora/ethereum-pqc-audit/actions/workflows/ci.yml)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](LICENSE-MIT)
+[![Unsafe Code: Denied](https://img.shields.io/badge/unsafe__code-deny-brightgreen.svg)](Cargo.toml)
+
 Pure-Rust (`#![deny(unsafe_code)]`), MIT/Apache-2.0 open-source toolkit for **Ethereum & EVM post-quantum readiness**: offline/RPC **EIP-7702 delegated EOA & historical public-key exposure auditing** plus a **trustless, zero-relayer `keccak256` WOTS+ verifier prototype & EVM gas benchmark**.
 
 > **Engineering Honesty Notice:** Ethereum mainnet does **not** currently provide a native post-quantum signature precompile (EIP-8141 and hash-based PQ consensus proposals remain under active R&D). Rather than relying on a trusted off-chain relayer, this repository focuses on (1) accurate **EIP-7702 / EOA exposure auditing** (strictly fail-closed when on-chain history is missing) and (2) **trustless EVM `KECCAK256`-based WOTS+/XMSS verification benchmarks** that work on Ethereum today.
